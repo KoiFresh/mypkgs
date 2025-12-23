@@ -3,4 +3,4 @@ let
   npkgs = import nixpkgs { config = {}; overlays = []; };
 in { pkgs ? npkgs, ...}: {
   librepods = pkgs.callPackage ./librepods {};
-}
+} // pkgs
